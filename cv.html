@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mustafa Ali Shaikh — Curriculum Vitae</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #0b0f19;
+      color: #1e293b;
+      padding: 2rem 1rem;
+      line-height: 1.6;
+    }
+
+    .toolbar {
+      max-width: 820px;
+      margin: 0 auto 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.65rem 1.25rem;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+    }
+
+    .btn-back {
+      background: rgba(255, 255, 255, 0.08);
+      color: #f8fafc;
+      border-color: rgba(255, 255, 255, 0.16);
+    }
+
+    .btn-print {
+      background: #e2b96f;
+      color: #090d16;
+    }
+
+    .cv-sheet {
+      max-width: 820px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 14px;
+      padding: 2.6rem 2.8rem;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+
+    .cv-header {
+      border-bottom: 2px solid #0f172a;
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .cv-header h1 {
+      font-family: "Syne", sans-serif;
+      font-size: 2rem;
+      color: #0f172a;
+      line-height: 1.2;
+    }
+
+    .cv-role {
+      font-size: 1.02rem;
+      font-weight: 600;
+      color: #9a6b1f;
+      margin-top: 0.25rem;
+    }
+
+    .cv-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem 1.2rem;
+      font-size: 0.88rem;
+      color: #475569;
+      margin-top: 0.65rem;
+    }
+
+    .cv-meta a {
+      color: #0f172a;
+      text-decoration: underline;
+    }
+
+    .cv-section {
+      margin-bottom: 1.4rem;
+    }
+
+    .cv-section h2 {
+      font-size: 0.92rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #0f172a;
+      border-bottom: 1px solid #cbd5e1;
+      padding-bottom: 0.3rem;
+      margin-bottom: 0.7rem;
+    }
+
+    .cv-section p {
+      font-size: 0.94rem;
+      color: #334155;
+    }
+
+    .item {
+      margin-bottom: 0.85rem;
+    }
+
+    .item-head {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      font-weight: 700;
+      color: #0f172a;
+      font-size: 0.96rem;
+    }
+
+    .item-sub {
+      font-size: 0.88rem;
+      color: #475569;
+      margin-bottom: 0.25rem;
+    }
+
+    ul {
+      padding-left: 1.2rem;
+      color: #334155;
+      font-size: 0.93rem;
+    }
+
+    li {
+      margin-bottom: 0.3rem;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+      .toolbar {
+        display: none;
+      }
+      .cv-sheet {
+        box-shadow: none;
+        border-radius: 0;
+        padding: 0;
+        max-width: 100%;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .cv-sheet {
+        padding: 1.6rem 1.35rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="index.html" class="btn btn-back">← Back to Portfolio</a>
+    <button type="button" class="btn btn-print" onclick="window.print()">Download / Save as PDF</button>
+  </div>
+
+  <main class="cv-sheet">
+    <header class="cv-header">
+      <h1>Mustafa Ali Shaikh</h1>
+      <p class="cv-role">BS Information Technology Student & Aspiring AI Engineer</p>
+      <div class="cv-meta">
+        <span>Jamshoro, Sindh, Pakistan</span>
+        <span>Email: mustafa.ali.shaikh@example.com</span>
+        <a href="https://github.com/MustafaAleee" target="_blank" rel="noopener noreferrer">github.com/MustafaAleee</a>
+        <a href="https://www.linkedin.com/in/mustafa-ali-3315573a6/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
+      </div>
+    </header>
+
+    <section class="cv-section">
+      <h2>Career Objective</h2>
+      <p>
+        6th-semester BS Information Technology student at the University of Sindh, Jamshoro, aspiring to become an AI Engineer. Focused on combining clean web development, Python programming, and agentic AI workflows with Git-connected cloud deployment.
+      </p>
+    </section>
+
+    <section class="cv-section">
+      <h2>Education</h2>
+      <div class="item">
+        <div class="item-head">
+          <span>Bachelor of Science in Information Technology (BS IT)</span>
+          <span>2024 – Present (6th Semester)</span>
+        </div>
+        <p class="item-sub">Department of Information Technology, University of Sindh, Jamshoro</p>
+        <ul>
+          <li>Completed 5 semesters (1st Semester: 12.02.2024 – 22.05.2024; 2nd Semester: 15.08.2024 – 18.12.2024) and currently studying in the 6th Semester (3rd Year).</li>
+          <li>Current coursework includes Cloud Computing, version control workflows, and live web deployment.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Technical Skills</h2>
+      <ul>
+        <li><strong>Web Development:</strong> HTML5, CSS3, Responsive Web Design, JavaScript (DOM Manipulation)</li>
+        <li><strong>Programming & AI:</strong> Python (Scripting & Logic), Agentic AI Concepts & Workflows (Learning)</li>
+        <li><strong>Cloud & Developer Tools:</strong> Git, GitHub, Vercel, Netlify, Visual Studio Code, Windows</li>
+      </ul>
+    </section>
+
+    <section class="cv-section">
+      <h2>Academic & Personal Projects</h2>
+      <div class="item">
+        <div class="item-head">
+          <span>Responsive IT Portfolio & Cloud Deployment</span>
+          <span>HTML5, CSS3, JS, GitHub, Vercel</span>
+        </div>
+        <ul>
+          <li>Designed and built a responsive multi-section portfolio website featuring structured academic details, project case study, and contact workflow.</li>
+          <li>Published source code to a public GitHub repository and configured automated deployment on Vercel.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <span>Python Automation & Logic Utilities</span>
+          <span>Python, VS Code, Git</span>
+        </div>
+        <ul>
+          <li>Created modular Python scripts for routine text/file processing and structured problem-solving practice.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <span>Agentic AI Workflow Experiments</span>
+          <span>Python, Agentic AI</span>
+        </div>
+        <ul>
+          <li>Explored multi-step prompt design and tool-assisted task execution workflows as part of self-directed AI engineering study.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Interests & Strengths</h2>
+      <ul>
+        <li><strong>Interests:</strong> Web Development, Python, Agentic AI, Gaming</li>
+        <li><strong>Strengths:</strong> Self-directed learning, persistent troubleshooting, structured execution</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
